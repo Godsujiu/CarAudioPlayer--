@@ -1,0 +1,182 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.caraudioplayer"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+11-->D:\网站\apk\CarAudioPlayer\app\src\main\AndroidManifest.xml:5:5-81
+11-->D:\网站\apk\CarAudioPlayer\app\src\main\AndroidManifest.xml:5:22-78
+12    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+12-->D:\网站\apk\CarAudioPlayer\app\src\main\AndroidManifest.xml:6:5-77
+12-->D:\网站\apk\CarAudioPlayer\app\src\main\AndroidManifest.xml:6:22-74
+13    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
+13-->D:\网站\apk\CarAudioPlayer\app\src\main\AndroidManifest.xml:7:5-92
+13-->D:\网站\apk\CarAudioPlayer\app\src\main\AndroidManifest.xml:7:22-89
+14    <uses-permission android:name="android.permission.WAKE_LOCK" />
+14-->D:\网站\apk\CarAudioPlayer\app\src\main\AndroidManifest.xml:8:5-68
+14-->D:\网站\apk\CarAudioPlayer\app\src\main\AndroidManifest.xml:8:22-65
+15    <uses-permission
+15-->D:\网站\apk\CarAudioPlayer\app\src\main\AndroidManifest.xml:9:5-107
+16        android:name="android.permission.READ_EXTERNAL_STORAGE"
+16-->D:\网站\apk\CarAudioPlayer\app\src\main\AndroidManifest.xml:9:22-77
+17        android:maxSdkVersion="32" />
+17-->D:\网站\apk\CarAudioPlayer\app\src\main\AndroidManifest.xml:9:78-104
+18    <uses-permission android:name="android.permission.READ_MEDIA_AUDIO" />
+18-->D:\网站\apk\CarAudioPlayer\app\src\main\AndroidManifest.xml:10:5-75
+18-->D:\网站\apk\CarAudioPlayer\app\src\main\AndroidManifest.xml:10:22-72
+19    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+19-->D:\网站\apk\CarAudioPlayer\app\src\main\AndroidManifest.xml:11:5-77
+19-->D:\网站\apk\CarAudioPlayer\app\src\main\AndroidManifest.xml:11:22-74
+20
+21    <permission
+21-->[androidx.core:core:1.12.0] C:\Users\godku_ioeb5vn\.gradle\caches\transforms-4\832de3b968bf0aeb766d0add9f962791\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+22        android:name="com.example.caraudioplayer.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+22-->[androidx.core:core:1.12.0] C:\Users\godku_ioeb5vn\.gradle\caches\transforms-4\832de3b968bf0aeb766d0add9f962791\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+23        android:protectionLevel="signature" />
+23-->[androidx.core:core:1.12.0] C:\Users\godku_ioeb5vn\.gradle\caches\transforms-4\832de3b968bf0aeb766d0add9f962791\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+24
+25    <uses-permission android:name="com.example.caraudioplayer.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+25-->[androidx.core:core:1.12.0] C:\Users\godku_ioeb5vn\.gradle\caches\transforms-4\832de3b968bf0aeb766d0add9f962791\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+25-->[androidx.core:core:1.12.0] C:\Users\godku_ioeb5vn\.gradle\caches\transforms-4\832de3b968bf0aeb766d0add9f962791\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+26
+27    <application
+27-->D:\网站\apk\CarAudioPlayer\app\src\main\AndroidManifest.xml:13:5-47:19
+28        android:allowBackup="true"
+28-->D:\网站\apk\CarAudioPlayer\app\src\main\AndroidManifest.xml:14:9-35
+29        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+29-->[androidx.core:core:1.12.0] C:\Users\godku_ioeb5vn\.gradle\caches\transforms-4\832de3b968bf0aeb766d0add9f962791\transformed\core-1.12.0\AndroidManifest.xml:28:18-86
+30        android:debuggable="true"
+31        android:extractNativeLibs="false"
+32        android:icon="@drawable/ic_app_logo"
+32-->D:\网站\apk\CarAudioPlayer\app\src\main\AndroidManifest.xml:17:9-45
+33        android:label="Car Audio Player"
+33-->D:\网站\apk\CarAudioPlayer\app\src\main\AndroidManifest.xml:15:9-41
+34        android:roundIcon="@drawable/ic_app_logo"
+34-->D:\网站\apk\CarAudioPlayer\app\src\main\AndroidManifest.xml:18:9-50
+35        android:supportsRtl="true"
+35-->D:\网站\apk\CarAudioPlayer\app\src\main\AndroidManifest.xml:16:9-35
+36        android:theme="@style/Theme.CarAudioPlayer" >
+36-->D:\网站\apk\CarAudioPlayer\app\src\main\AndroidManifest.xml:19:9-52
+37        <activity
+37-->D:\网站\apk\CarAudioPlayer\app\src\main\AndroidManifest.xml:21:9-28:20
+38            android:name="com.example.caraudioplayer.MainActivity"
+38-->D:\网站\apk\CarAudioPlayer\app\src\main\AndroidManifest.xml:22:13-41
+39            android:exported="true" >
+39-->D:\网站\apk\CarAudioPlayer\app\src\main\AndroidManifest.xml:23:13-36
+40            <intent-filter>
+40-->D:\网站\apk\CarAudioPlayer\app\src\main\AndroidManifest.xml:24:13-27:29
+41                <action android:name="android.intent.action.MAIN" />
+41-->D:\网站\apk\CarAudioPlayer\app\src\main\AndroidManifest.xml:25:17-69
+41-->D:\网站\apk\CarAudioPlayer\app\src\main\AndroidManifest.xml:25:25-66
+42
+43                <category android:name="android.intent.category.LAUNCHER" />
+43-->D:\网站\apk\CarAudioPlayer\app\src\main\AndroidManifest.xml:26:17-77
+43-->D:\网站\apk\CarAudioPlayer\app\src\main\AndroidManifest.xml:26:27-74
+44            </intent-filter>
+45        </activity>
+46
+47        <receiver
+47-->D:\网站\apk\CarAudioPlayer\app\src\main\AndroidManifest.xml:30:9-39:20
+48            android:name="com.example.caraudioplayer.BootReceiver"
+48-->D:\网站\apk\CarAudioPlayer\app\src\main\AndroidManifest.xml:31:13-41
+49            android:enabled="true"
+49-->D:\网站\apk\CarAudioPlayer\app\src\main\AndroidManifest.xml:32:13-35
+50            android:exported="true"
+50-->D:\网站\apk\CarAudioPlayer\app\src\main\AndroidManifest.xml:33:13-36
+51            android:permission="android.permission.RECEIVE_BOOT_COMPLETED" >
+51-->D:\网站\apk\CarAudioPlayer\app\src\main\AndroidManifest.xml:34:13-75
+52            <intent-filter>
+52-->D:\网站\apk\CarAudioPlayer\app\src\main\AndroidManifest.xml:35:13-38:29
+53                <action android:name="android.intent.action.BOOT_COMPLETED" />
+53-->D:\网站\apk\CarAudioPlayer\app\src\main\AndroidManifest.xml:36:17-79
+53-->D:\网站\apk\CarAudioPlayer\app\src\main\AndroidManifest.xml:36:25-76
+54                <action android:name="android.intent.action.QUICKBOOT_POWERON" />
+54-->D:\网站\apk\CarAudioPlayer\app\src\main\AndroidManifest.xml:37:17-82
+54-->D:\网站\apk\CarAudioPlayer\app\src\main\AndroidManifest.xml:37:25-79
+55            </intent-filter>
+56        </receiver>
+57
+58        <service
+58-->D:\网站\apk\CarAudioPlayer\app\src\main\AndroidManifest.xml:41:9-45:61
+59            android:name="com.example.caraudioplayer.AudioPlayerService"
+59-->D:\网站\apk\CarAudioPlayer\app\src\main\AndroidManifest.xml:42:13-47
+60            android:enabled="true"
+60-->D:\网站\apk\CarAudioPlayer\app\src\main\AndroidManifest.xml:43:13-35
+61            android:exported="false"
+61-->D:\网站\apk\CarAudioPlayer\app\src\main\AndroidManifest.xml:44:13-37
+62            android:foregroundServiceType="mediaPlayback" />
+62-->D:\网站\apk\CarAudioPlayer\app\src\main\AndroidManifest.xml:45:13-58
+63
+64        <provider
+64-->[androidx.emoji2:emoji2:1.2.0] C:\Users\godku_ioeb5vn\.gradle\caches\transforms-4\03f1b68ccdec955a5321b84448b17d79\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+65            android:name="androidx.startup.InitializationProvider"
+65-->[androidx.emoji2:emoji2:1.2.0] C:\Users\godku_ioeb5vn\.gradle\caches\transforms-4\03f1b68ccdec955a5321b84448b17d79\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:25:13-67
+66            android:authorities="com.example.caraudioplayer.androidx-startup"
+66-->[androidx.emoji2:emoji2:1.2.0] C:\Users\godku_ioeb5vn\.gradle\caches\transforms-4\03f1b68ccdec955a5321b84448b17d79\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:26:13-68
+67            android:exported="false" >
+67-->[androidx.emoji2:emoji2:1.2.0] C:\Users\godku_ioeb5vn\.gradle\caches\transforms-4\03f1b68ccdec955a5321b84448b17d79\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:27:13-37
+68            <meta-data
+68-->[androidx.emoji2:emoji2:1.2.0] C:\Users\godku_ioeb5vn\.gradle\caches\transforms-4\03f1b68ccdec955a5321b84448b17d79\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+69                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+69-->[androidx.emoji2:emoji2:1.2.0] C:\Users\godku_ioeb5vn\.gradle\caches\transforms-4\03f1b68ccdec955a5321b84448b17d79\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:30:17-75
+70                android:value="androidx.startup" />
+70-->[androidx.emoji2:emoji2:1.2.0] C:\Users\godku_ioeb5vn\.gradle\caches\transforms-4\03f1b68ccdec955a5321b84448b17d79\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:31:17-49
+71            <meta-data
+71-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\godku_ioeb5vn\.gradle\caches\transforms-4\f8dbea06b0f48b59a3f2cb3d9a82cd20\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:29:13-31:52
+72                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+72-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\godku_ioeb5vn\.gradle\caches\transforms-4\f8dbea06b0f48b59a3f2cb3d9a82cd20\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:30:17-78
+73                android:value="androidx.startup" />
+73-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\godku_ioeb5vn\.gradle\caches\transforms-4\f8dbea06b0f48b59a3f2cb3d9a82cd20\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:31:17-49
+74            <meta-data
+74-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\godku_ioeb5vn\.gradle\caches\transforms-4\e7b9872052ccb3818e615978617c1f0c\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+75                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+75-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\godku_ioeb5vn\.gradle\caches\transforms-4\e7b9872052ccb3818e615978617c1f0c\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+76                android:value="androidx.startup" />
+76-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\godku_ioeb5vn\.gradle\caches\transforms-4\e7b9872052ccb3818e615978617c1f0c\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+77        </provider>
+78
+79        <receiver
+79-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\godku_ioeb5vn\.gradle\caches\transforms-4\e7b9872052ccb3818e615978617c1f0c\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+80            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+80-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\godku_ioeb5vn\.gradle\caches\transforms-4\e7b9872052ccb3818e615978617c1f0c\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+81            android:directBootAware="false"
+81-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\godku_ioeb5vn\.gradle\caches\transforms-4\e7b9872052ccb3818e615978617c1f0c\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+82            android:enabled="true"
+82-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\godku_ioeb5vn\.gradle\caches\transforms-4\e7b9872052ccb3818e615978617c1f0c\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+83            android:exported="true"
+83-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\godku_ioeb5vn\.gradle\caches\transforms-4\e7b9872052ccb3818e615978617c1f0c\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+84            android:permission="android.permission.DUMP" >
+84-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\godku_ioeb5vn\.gradle\caches\transforms-4\e7b9872052ccb3818e615978617c1f0c\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+85            <intent-filter>
+85-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\godku_ioeb5vn\.gradle\caches\transforms-4\e7b9872052ccb3818e615978617c1f0c\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+86                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+86-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\godku_ioeb5vn\.gradle\caches\transforms-4\e7b9872052ccb3818e615978617c1f0c\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+86-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\godku_ioeb5vn\.gradle\caches\transforms-4\e7b9872052ccb3818e615978617c1f0c\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+87            </intent-filter>
+88            <intent-filter>
+88-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\godku_ioeb5vn\.gradle\caches\transforms-4\e7b9872052ccb3818e615978617c1f0c\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+89                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+89-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\godku_ioeb5vn\.gradle\caches\transforms-4\e7b9872052ccb3818e615978617c1f0c\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+89-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\godku_ioeb5vn\.gradle\caches\transforms-4\e7b9872052ccb3818e615978617c1f0c\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+90            </intent-filter>
+91            <intent-filter>
+91-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\godku_ioeb5vn\.gradle\caches\transforms-4\e7b9872052ccb3818e615978617c1f0c\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+92                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+92-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\godku_ioeb5vn\.gradle\caches\transforms-4\e7b9872052ccb3818e615978617c1f0c\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+92-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\godku_ioeb5vn\.gradle\caches\transforms-4\e7b9872052ccb3818e615978617c1f0c\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+93            </intent-filter>
+94            <intent-filter>
+94-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\godku_ioeb5vn\.gradle\caches\transforms-4\e7b9872052ccb3818e615978617c1f0c\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+95                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+95-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\godku_ioeb5vn\.gradle\caches\transforms-4\e7b9872052ccb3818e615978617c1f0c\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+95-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\godku_ioeb5vn\.gradle\caches\transforms-4\e7b9872052ccb3818e615978617c1f0c\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+96            </intent-filter>
+97        </receiver>
+98    </application>
+99
+100</manifest>

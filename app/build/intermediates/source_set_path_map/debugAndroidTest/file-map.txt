@@ -1,0 +1,4 @@
+com.example.caraudioplayer.test.app-androidTest-0 D:\网站\apk\CarAudioPlayer\app\build\generated\res\resValues\androidTest\debug
+com.example.caraudioplayer.test.app-mergeDebugAndroidTestResources-1 D:\网站\apk\CarAudioPlayer\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.example.caraudioplayer.test.app-mergeDebugAndroidTestResources-2 D:\网站\apk\CarAudioPlayer\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.example.caraudioplayer.test.app-merged_res-3 D:\网站\apk\CarAudioPlayer\app\build\intermediates\merged_res\debugAndroidTest

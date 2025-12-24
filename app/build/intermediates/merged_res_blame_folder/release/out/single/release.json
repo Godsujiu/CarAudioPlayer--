@@ -1,0 +1,50 @@
+[
+    {
+        "merged": "C:\\Users\\godku_ioeb5vn\\.gradle\\daemon\\8.6\\com.example.caraudioplayer.app-merged_res-31:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\godku_ioeb5vn\\.gradle\\daemon\\8.6\\com.example.caraudioplayer.app-main-32:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "com.example.caraudioplayer.app-merged_res-31:/drawable_ic_pause.xml.flat",
+        "source": "com.example.caraudioplayer.app-main-32:/drawable/ic_pause.xml"
+    },
+    {
+        "merged": "com.example.caraudioplayer.app-merged_res-31:/drawable_ic_settings.xml.flat",
+        "source": "com.example.caraudioplayer.app-main-32:/drawable/ic_settings.xml"
+    },
+    {
+        "merged": "C:\\Users\\godku_ioeb5vn\\.gradle\\daemon\\8.6\\com.example.caraudioplayer.app-merged_res-31:\\layout_item_audio.xml.flat",
+        "source": "C:\\Users\\godku_ioeb5vn\\.gradle\\daemon\\8.6\\com.example.caraudioplayer.app-main-32:\\layout\\item_audio.xml"
+    },
+    {
+        "merged": "com.example.caraudioplayer.app-merged_res-31:/drawable_ic_add.xml.flat",
+        "source": "com.example.caraudioplayer.app-main-32:/drawable/ic_add.xml"
+    },
+    {
+        "merged": "com.example.caraudioplayer.app-merged_res-31:/layout_item_audio.xml.flat",
+        "source": "com.example.caraudioplayer.app-main-32:/layout/item_audio.xml"
+    },
+    {
+        "merged": "com.example.caraudioplayer.app-merged_res-31:/layout_activity_main.xml.flat",
+        "source": "com.example.caraudioplayer.app-main-32:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.caraudioplayer.app-merged_res-31:/drawable_ic_delete.xml.flat",
+        "source": "com.example.caraudioplayer.app-main-32:/drawable/ic_delete.xml"
+    },
+    {
+        "merged": "com.example.caraudioplayer.app-merged_res-31:/drawable_ic_check_circle.xml.flat",
+        "source": "com.example.caraudioplayer.app-main-32:/drawable/ic_check_circle.xml"
+    },
+    {
+        "merged": "com.example.caraudioplayer.app-merged_res-31:/drawable_ic_volume_up.xml.flat",
+        "source": "com.example.caraudioplayer.app-main-32:/drawable/ic_volume_up.xml"
+    },
+    {
+        "merged": "com.example.caraudioplayer.app-merged_res-31:/drawable_ic_play_arrow.xml.flat",
+        "source": "com.example.caraudioplayer.app-main-32:/drawable/ic_play_arrow.xml"
+    },
+    {
+        "merged": "com.example.caraudioplayer.app-merged_res-31:/drawable_ic_music_note.xml.flat",
+        "source": "com.example.caraudioplayer.app-main-32:/drawable/ic_music_note.xml"
+    }
+]

@@ -1,0 +1,4 @@
+#Wed Dec 24 12:12:29 CST 2025
+base.0=D\:\\网站\\apk\\CarAudioPlayer\\app\\build\\intermediates\\dex\\debugAndroidTest\\mergeProjectDexDebugAndroidTest\\0\\classes.dex
+path.0=0/classes.dex
+renamed.0=classes.dex

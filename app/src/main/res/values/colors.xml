@@ -1,0 +1,18 @@
+<resources>
+    <color name="car_background">#121212</color>
+    <color name="car_surface">#1E1E1E</color>
+    <color name="car_primary">#00E5FF</color>
+    <color name="car_primary_variant">#00B8D4</color>
+    <color name="car_on_primary">#000000</color>
+    <color name="car_on_background">#FFFFFF</color>
+    <color name="car_on_surface">#E0E0E0</color>
+    <color name="car_secondary">#FF4081</color>
+    <color name="car_divider">#2C2C2C</color>
+    
+    <color name="purple_500">#6200EE</color>
+    <color name="purple_700">#3700B3</color>
+    <color name="teal_200">#03DAC5</color>
+    <color name="teal_700">#018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

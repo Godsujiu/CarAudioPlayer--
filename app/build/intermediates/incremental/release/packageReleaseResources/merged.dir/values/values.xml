@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="car_background">#121212</color>
+    <color name="car_divider">#2C2C2C</color>
+    <color name="car_on_background">#FFFFFF</color>
+    <color name="car_on_primary">#000000</color>
+    <color name="car_on_surface">#E0E0E0</color>
+    <color name="car_primary">#00E5FF</color>
+    <color name="car_primary_variant">#00B8D4</color>
+    <color name="car_secondary">#FF4081</color>
+    <color name="car_surface">#1E1E1E</color>
+    <color name="purple_500">#6200EE</color>
+    <color name="purple_700">#3700B3</color>
+    <color name="teal_200">#03DAC5</color>
+    <color name="teal_700">#018786</color>
+    <color name="white">#FFFFFFFF</color>
+    <style name="CarCardStyle" parent="Widget.MaterialComponents.CardView">
+        <item name="cardBackgroundColor">@color/car_surface</item>
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardElevation">4dp</item>
+        <item name="contentPadding">16dp</item>
+    </style>
+    <style name="Theme.CarAudioPlayer" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/car_primary</item>
+        <item name="colorPrimaryVariant">@color/car_primary_variant</item>
+        <item name="colorOnPrimary">@color/car_on_primary</item>
+        
+        <item name="android:windowBackground">@color/car_background</item>
+        <item name="android:statusBarColor">@color/car_background</item>
+        <item name="android:navigationBarColor">@color/car_background</item>
+        
+        <item name="colorSurface">@color/car_surface</item>
+        <item name="colorOnSurface">@color/car_on_surface</item>
+        
+        <item name="android:textColor">@color/car_on_background</item>
+        <item name="android:textColorSecondary">@color/car_on_surface</item>
+    </style>
+</resources>

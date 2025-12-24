@@ -1,0 +1,24 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.CarAudioPlayer" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/car_primary</item>
+        <item name="colorPrimaryVariant">@color/car_primary_variant</item>
+        <item name="colorOnPrimary">@color/car_on_primary</item>
+        
+        <item name="android:windowBackground">@color/car_background</item>
+        <item name="android:statusBarColor">@color/car_background</item>
+        <item name="android:navigationBarColor">@color/car_background</item>
+        
+        <item name="colorSurface">@color/car_surface</item>
+        <item name="colorOnSurface">@color/car_on_surface</item>
+        
+        <item name="android:textColor">@color/car_on_background</item>
+        <item name="android:textColorSecondary">@color/car_on_surface</item>
+    </style>
+    
+    <style name="CarCardStyle" parent="Widget.MaterialComponents.CardView">
+        <item name="cardBackgroundColor">@color/car_surface</item>
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardElevation">4dp</item>
+        <item name="contentPadding">16dp</item>
+    </style>
+</resources>

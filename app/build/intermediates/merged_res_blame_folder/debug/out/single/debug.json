@@ -1,0 +1,74 @@
+[
+    {
+        "merged": "C:\\Users\\godku_ioeb5vn\\.gradle\\daemon\\8.6\\com.example.caraudioplayer.app-merged_res-31:\\drawable_ic_delete.xml.flat",
+        "source": "C:\\Users\\godku_ioeb5vn\\.gradle\\daemon\\8.6\\com.example.caraudioplayer.app-main-33:\\drawable\\ic_delete.xml"
+    },
+    {
+        "merged": "C:\\Users\\godku_ioeb5vn\\.gradle\\daemon\\8.6\\com.example.caraudioplayer.app-merged_res-31:\\drawable_ic_play_arrow.xml.flat",
+        "source": "C:\\Users\\godku_ioeb5vn\\.gradle\\daemon\\8.6\\com.example.caraudioplayer.app-main-33:\\drawable\\ic_play_arrow.xml"
+    },
+    {
+        "merged": "C:\\Users\\godku_ioeb5vn\\.gradle\\daemon\\8.6\\com.example.caraudioplayer.app-merged_res-31:\\drawable_wallpaper_2.xml.flat",
+        "source": "C:\\Users\\godku_ioeb5vn\\.gradle\\daemon\\8.6\\com.example.caraudioplayer.app-main-33:\\drawable\\wallpaper_2.xml"
+    },
+    {
+        "merged": "C:\\Users\\godku_ioeb5vn\\.gradle\\daemon\\8.6\\com.example.caraudioplayer.app-merged_res-31:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\godku_ioeb5vn\\.gradle\\daemon\\8.6\\com.example.caraudioplayer.app-main-33:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\godku_ioeb5vn\\.gradle\\daemon\\8.6\\com.example.caraudioplayer.app-merged_res-31:\\drawable_ic_check_circle.xml.flat",
+        "source": "C:\\Users\\godku_ioeb5vn\\.gradle\\daemon\\8.6\\com.example.caraudioplayer.app-main-33:\\drawable\\ic_check_circle.xml"
+    },
+    {
+        "merged": "C:\\Users\\godku_ioeb5vn\\.gradle\\daemon\\8.6\\com.example.caraudioplayer.app-merged_res-31:\\drawable_ic_volume_up.xml.flat",
+        "source": "C:\\Users\\godku_ioeb5vn\\.gradle\\daemon\\8.6\\com.example.caraudioplayer.app-main-33:\\drawable\\ic_volume_up.xml"
+    },
+    {
+        "merged": "C:\\Users\\godku_ioeb5vn\\.gradle\\daemon\\8.6\\com.example.caraudioplayer.app-merged_res-31:\\drawable_ic_theme.xml.flat",
+        "source": "C:\\Users\\godku_ioeb5vn\\.gradle\\daemon\\8.6\\com.example.caraudioplayer.app-main-33:\\drawable\\ic_theme.xml"
+    },
+    {
+        "merged": "C:\\Users\\godku_ioeb5vn\\.gradle\\daemon\\8.6\\com.example.caraudioplayer.app-merged_res-31:\\layout_item_audio.xml.flat",
+        "source": "C:\\Users\\godku_ioeb5vn\\.gradle\\daemon\\8.6\\com.example.caraudioplayer.app-main-33:\\layout\\item_audio.xml"
+    },
+    {
+        "merged": "C:\\Users\\godku_ioeb5vn\\.gradle\\daemon\\8.6\\com.example.caraudioplayer.app-merged_res-31:\\drawable_wallpaper_1.xml.flat",
+        "source": "C:\\Users\\godku_ioeb5vn\\.gradle\\daemon\\8.6\\com.example.caraudioplayer.app-main-33:\\drawable\\wallpaper_1.xml"
+    },
+    {
+        "merged": "C:\\Users\\godku_ioeb5vn\\.gradle\\daemon\\8.6\\com.example.caraudioplayer.app-merged_res-31:\\drawable_ic_app_logo.xml.flat",
+        "source": "C:\\Users\\godku_ioeb5vn\\.gradle\\daemon\\8.6\\com.example.caraudioplayer.app-main-33:\\drawable\\ic_app_logo.xml"
+    },
+    {
+        "merged": "C:\\Users\\godku_ioeb5vn\\.gradle\\daemon\\8.6\\com.example.caraudioplayer.app-merged_res-31:\\drawable_ic_pause.xml.flat",
+        "source": "C:\\Users\\godku_ioeb5vn\\.gradle\\daemon\\8.6\\com.example.caraudioplayer.app-main-33:\\drawable\\ic_pause.xml"
+    },
+    {
+        "merged": "C:\\Users\\godku_ioeb5vn\\.gradle\\daemon\\8.6\\com.example.caraudioplayer.app-merged_res-31:\\drawable_ic_music_note.xml.flat",
+        "source": "C:\\Users\\godku_ioeb5vn\\.gradle\\daemon\\8.6\\com.example.caraudioplayer.app-main-33:\\drawable\\ic_music_note.xml"
+    },
+    {
+        "merged": "com.example.caraudioplayer.app-merged_res-31:/layout_activity_main.xml.flat",
+        "source": "com.example.caraudioplayer.app-main-33:/layout/activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\godku_ioeb5vn\\.gradle\\daemon\\8.6\\com.example.caraudioplayer.app-merged_res-31:\\drawable_ic_add.xml.flat",
+        "source": "C:\\Users\\godku_ioeb5vn\\.gradle\\daemon\\8.6\\com.example.caraudioplayer.app-main-33:\\drawable\\ic_add.xml"
+    },
+    {
+        "merged": "C:\\Users\\godku_ioeb5vn\\.gradle\\daemon\\8.6\\com.example.caraudioplayer.app-merged_res-31:\\drawable_wallpaper_1.png.flat",
+        "source": "C:\\Users\\godku_ioeb5vn\\.gradle\\daemon\\8.6\\com.example.caraudioplayer.app-main-33:\\drawable\\wallpaper_1.png"
+    },
+    {
+        "merged": "C:\\Users\\godku_ioeb5vn\\.gradle\\daemon\\8.6\\com.example.caraudioplayer.app-merged_res-31:\\drawable_wallpaper_2.png.flat",
+        "source": "C:\\Users\\godku_ioeb5vn\\.gradle\\daemon\\8.6\\com.example.caraudioplayer.app-main-33:\\drawable\\wallpaper_2.png"
+    },
+    {
+        "merged": "C:\\Users\\godku_ioeb5vn\\.gradle\\daemon\\8.6\\com.example.caraudioplayer.app-merged_res-31:\\drawable_ic_app_logo.jpg.flat",
+        "source": "C:\\Users\\godku_ioeb5vn\\.gradle\\daemon\\8.6\\com.example.caraudioplayer.app-main-33:\\drawable\\ic_app_logo.jpg"
+    },
+    {
+        "merged": "C:\\Users\\godku_ioeb5vn\\.gradle\\daemon\\8.6\\com.example.caraudioplayer.app-merged_res-31:\\drawable_ic_settings.xml.flat",
+        "source": "C:\\Users\\godku_ioeb5vn\\.gradle\\daemon\\8.6\\com.example.caraudioplayer.app-main-33:\\drawable\\ic_settings.xml"
+    }
+]
